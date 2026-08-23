@@ -1,0 +1,14 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://eventhub.rahulshettyacademy.com",
+      "localStorage": [
+        {
+          "name": "eventhub_token",
+          "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjE5NjQ3LCJlbWFpbCI6InByaXlhNzczQGdtYWlsLmNvbSIsImlhdCI6MTc4NjgwMjExMSwiZXhwIjoxNzg3NDA2OTExfQ.nrg6XL8ZcZlVjeXsALsSbeJpkiSFkcwnk-4tkShoXRw"
+        }
+      ]
+    }
+  ]
+}
