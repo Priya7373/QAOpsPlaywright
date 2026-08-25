@@ -3,7 +3,7 @@ const { request } = require('node:http');
 
 test.only('login test', async ({ page }) => {
 
-  //change code
+  //change code in main
   const username = page.locator("#username");
   const password = page.locator("[type = 'password']");
   const signin = page.locator("input.btn");
